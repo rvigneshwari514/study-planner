@@ -1,48 +1,119 @@
 # Smart Study Planner
-A MERN app where students plan study sessions, see reminders and track daily progress.
+
+A MERN Stack application that helps students organise study sessions, set in-app reminders and track daily learning progress.
+
+## Live Application
+
+- Frontend: https://study-planner-one-rose.vercel.app
+- Backend API: https://study-planner-5sbv.vercel.app/api
+- GitHub Repository: https://github.com/rvigneshwari514/study-planner
 
 ## Features
-Register, login, logout; add, view, edit, delete sessions; Completed/Pending toggle; Due Now and Overdue labels; daily progress; protected pages; each user sees only their own data.
 
-## Technologies
-MongoDB Atlas, Mongoose, Express, React (Vite), React Router, Node.js, bcrypt, JWT.
+- Student registration, login and logout
+- Create, view, edit and delete study sessions
+- Mark sessions as Completed or Pending
+- Due Now and Overdue reminder labels
+- Dashboard showing today's sessions
+- Daily progress summary
+- Protected pages using JWT authentication
+- Each user can access only their own sessions
 
-## Setup (Node 18+)
-1. `cd server && npm install`, copy `.env.example` to `.env`, fill it in, then `npm run dev`
-2. In a second terminal: `cd client && npm install`, copy `.env.example` to `.env`, then `npm run dev`
-3. Open http://localhost:5173
+## Technologies Used
 
-## Environment variables
-Server: `PORT`, `MONGO_URI`, `JWT_SECRET`, `CLIENT_URL`. Client: `VITE_API_URL`.
+- MongoDB Atlas
+- Mongoose
+- Express.js
+- React.js (Vite)
+- Node.js
+- React Router
+- bcrypt
+- JSON Web Token (JWT)
+- Fetch API
 
-## API endpoints
-| Method | Path | Body / notes |
+## Project Structure
+
+- client – React frontend
+- server – Express backend
+
+## Local Setup
+
+1. Clone this repository.
+2. Run `cd server && npm install`.
+3. Copy `.env.example` to `.env` inside the server folder.
+4. Add the required server environment variables.
+5. Run `npm run dev` inside the server folder.
+6. Open another terminal and run `cd client && npm install`.
+7. Copy `.env.example` to `.env` inside the client folder.
+8. Set the frontend API URL.
+9. Run `npm run dev` inside the client folder.
+10. Open http://localhost:5173.
+
+## Environment Variables
+
+Server:
+- PORT
+- MONGO_URI
+- JWT_SECRET
+- CLIENT_URL
+
+Client:
+- VITE_API_URL
+
+Do not upload real environment variable values or passwords.
+
+## API Endpoints
+
+| Method | Endpoint | Purpose |
 |---|---|---|
-| POST | /api/auth/register | name, email, password |
-| POST | /api/auth/login | email, password (returns token) |
-| GET, POST | /api/sessions | list, create |
-| GET, PUT, DELETE | /api/sessions/:id | view, update, delete |
+| POST | /api/auth/register | Register |
+| POST | /api/auth/login | Login |
+| GET | /api/sessions | Get sessions |
+| POST | /api/sessions | Create session |
+| GET | /api/sessions/:id | Get one session |
+| PUT | /api/sessions/:id | Update session |
+| DELETE | /api/sessions/:id | Delete session |
 
-Session routes need `Authorization: Bearer <token>`. Create body:
-`{"subject":"Maths","topic":"Limits","studyDate":"2026-12-22","duration":45,"reminderTime":"18:30"}`
+Session endpoints require a valid JWT token.
 
-## Deployment
-1. Atlas: create a free cluster and database user, allow network access, copy the connection string.
-2. Render (Web Service): root `server`, build `npm install`, start `npm start`, add the server variables.
-3. Vercel: root `client`, set `VITE_API_URL=https://<render-app>/api`.
-4. Set Render's `CLIENT_URL` to the Vercel URL (no trailing slash).
+## Test Login
 
-Live link: _add here_
+Create a separate demo account using the Register page.
 
-## Test login
-_Register a demo account on the live app and write it here._
+Demo email: [Add demo account email]
+Demo password: [Add demo account password]
+
+Do not publish your personal account password.
 
 ## Screenshots
-_Add Login, Dashboard, Add Session and Progress summary._
 
-## AI usage
-| Prompt used | How I checked it / what I changed |
+Add these screenshots to a folder named `screenshots`:
+
+1. Login page
+2. Dashboard
+3. Add Session page
+4. Edit Session page
+5. Reminder status
+6. Daily Progress summary
+
+## AI Tools and Prompts
+
+AI tools used: ChatGPT and Google Gemini.
+
+| Prompt | How the output was checked |
 |---|---|
-| "I want a mini project based on these requirements" (Claude, with the requirement PDF) | _your note_ |
-| _your debugging prompt_ | _your note_ |
-| _your README or testing prompt_ | _your note_ |
+| Help me build a Smart Study Planner using the MERN Stack according to my project requirements. | Checked the generated features against the project requirements. |
+| Help me debug the Failed to fetch error between my React frontend and Express backend. | Checked the deployment URLs and tested the live application. |
+| Help me prepare a README for my MERN Stack Smart Study Planner project. | Reviewed the README and corrected the deployment links and environment variable names. |
+
+AI-generated code and suggestions were reviewed and tested during development.
+
+## Deployment
+
+- Frontend deployed on Vercel.
+- Backend deployed on Vercel.
+- Database hosted on MongoDB Atlas.
+
+## Author
+
+Individual MERN Stack Mini Project.
