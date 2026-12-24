@@ -80,8 +80,7 @@ Session endpoints require a valid JWT token.
 
 Create a separate demo account using the Register page.
 
-Demo email: [Add demo account email]
-Demo password: [Add demo account password]
+No shared demo credentials are provided. Create your own account using the Register page to test the application.
 
 Do not publish your personal account password.
 
